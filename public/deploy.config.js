@@ -5,7 +5,7 @@
 export const deployConfig = {
   // Full origin where THIS site is served (no trailing slash, no path).
   // Drives canonical URLs, Open Graph tags and the sitemap.
-  siteUrl: 'https://atlasofclimatechange.org',
+  siteUrl: 'https://atlasdelcambioclimatico.es',
 
   // Path the site is served under:
   //   '/'          → custom domain at the root
@@ -14,11 +14,11 @@ export const deployConfig = {
 
   // Language of THIS fork (ISO code, e.g. 'en', 'cs'). Sets <html lang> and
   // og:locale. One value per fork — the site is single-language.
-  lang: 'en',
+  lang: 'es',
 
   // Decap CMS GitHub backend (admin login + content writes).
   cms: {
-    repo: 'faktaoklimatu/web-atlas-of-climate-change', // '<owner>/<repo>'
+    repo: 'faktaoklimatu/web-atlas-del-cambio-climatico', // '<owner>/<repo>'
     branch: 'master',
     // OAuth broker for "Login with GitHub". Empty = CMS login is not wired up
     // yet; deploy your own proxy (oauth-worker/) and put its origin here.
