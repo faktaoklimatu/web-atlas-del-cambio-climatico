@@ -7,54 +7,59 @@
  */
 export const ui = {
   a11y: {
-    skipToContent: 'Skip to content',
+    skipToContent: 'Saltar al contenido',
   },
 
   nav: {
-    title: 'Atlas of Climate Change',
-    subtitle: 'A Visual Guide to the Science and Data',
-    primaryLabel: 'Primary',
-    about: 'About',
-    downloadPdf: 'Download Atlas in PDF',
-    changeLanguage: 'Change language',
-    menu: 'Menu',
-    closeMenu: 'Close menu',
-    languages: 'Languages',
+    title: 'Atlas del Cambio Climático',
+    subtitle: 'Una guía visual de la ciencia y los datos',
+    primaryLabel: 'Principal',
+    about: 'Acerca del Atlas',
+    downloadPdf: 'Descargar el Atlas en PDF',
+    changeLanguage: 'Cambiar idioma',
+    menu: 'Menú',
+    closeMenu: 'Cerrar menú',
+    languages: 'Idiomas',
   },
 
   feed: {
-    contents: 'Contents',
-    closeContents: 'Close contents',
-    tocLabel: 'Table of contents',
-    viewMode: 'View mode',
-    list: 'List',
-    grid: 'Grid',
+    contents: 'Índice',
+    closeContents: 'Cerrar índice',
+    tocLabel: 'Índice',
+    viewMode: 'Modo de vista',
+    list: 'Lista',
+    grid: 'Cuadrícula',
   },
 
   detail: {
-    back: 'Back to homepage',
-    download: 'Download',
-    underlyingData: 'Underlying data',
-    dataTable: 'Our data table',
-    previousInfographic: 'Previous infographic',
-    nextInfographic: 'Next infographic',
+    back: 'Volver a la página principal',
+    download: 'Descargar',
+    underlyingData: 'Datos de origen',
+    dataTable: 'Nuestra tabla de datos',
+    previousInfographic: 'Infografía anterior',
+    nextInfographic: 'Infografía siguiente',
+  },
+
+  footnotes: {
+    label: 'Notas',
+    backLabel: 'Volver a la referencia {reference}',
   },
 
   about: {
-    externalLinks: 'External links',
+    externalLinks: 'Enlaces externos',
   },
 
   notFound: {
     heading: '404',
-    subheading: 'Page Submerged',
-    homeLabel: 'Back to homepage',
+    subheading: 'Página sumergida',
+    homeLabel: 'Volver a la página principal',
   },
 
   footer: {
-    followUs: 'Follow us on social media',
-    downloadPdf: 'Download Atlas in PDF',
-    languageLabel: 'Available language versions',
-    languageInterest: 'Interested in the Atlas of Climate Change in your own language?',
-    getInYourLanguage: 'Get the Atlas in your language',
+    followUs: 'Síguenos en redes sociales',
+    downloadPdf: 'Descargar el Atlas en PDF',
+    languageLabel: 'Versiones disponibles en otros idiomas',
+    languageInterest: '¿Te interesa el Atlas del Cambio Climático en tu idioma?',
+    getInYourLanguage: 'Consigue el Atlas en tu idioma',
   },
 } as const;

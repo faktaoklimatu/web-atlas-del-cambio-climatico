@@ -1,57 +1,55 @@
 ---
-title: About the Atlas of Climate Change
-description: A Visual Guide to the Science and Data — who makes the Atlas, and how to use it.
+title: Acerca del Atlas del Cambio Climático
+description: "Una guía visual de la ciencia y los datos: quién hace el Atlas y cómo usarlo."
 ---
 
-*A Visual Guide to the Science and Data*
+*Una guía visual de la ciencia y los datos*
 
-![The Atlas of Climate Change: cover and an open spread](/images/about/atlas-mockup.png)
+En el polarizado debate sobre el clima, la gente tiende a irse a los extremos: la negación o la desesperanza. El Atlas del Cambio Climático ofrece un terreno firme, basado en hechos: infografías claras y textos accesibles que combinan el rigor científico con una lectura sencilla.
 
-In the polarised climate debate, people often gravitate toward extremes – denial or despair. The Atlas of Climate Change offers solid, fact-based ground: clear infographics and accessible text, combining scientific rigour with genuine readability.
+El Atlas te ofrece:
 
-The Atlas gives you:
+- **Un ancla en los datos**: datos actuales de instituciones de referencia como la NASA, la NOAA y el IPCC
+- **Un mapa visual**: las conexiones clave de un vistazo, en infografías claras
+- **Una brújula temática**: las causas, las consecuencias, las tendencias y las posibles soluciones
 
-- **Data anchor** – current data from leading institutions such as NASA, NOAA, and IPCC
-- **Visual map** – key connections at a glance, in clear infographics
-- **Thematic compass** – the causes, impacts, trends, and possible solutions
+## A quién va dirigido
 
-[**Download the full Atlas as a PDF**](/images/atlas/atlas-of-climate-change-online.pdf)
+El Atlas es una guía fiable para cualquiera que quiera entender a fondo el cambio climático:
 
-## Who is it for
+- **Periodistas, administraciones públicas y empresas**: orientación rápida en los datos y su contexto, con fuentes que se pueden citar
+- **Estudiantes y docentes**: una visión completa del tema, que puede servir de eje para la enseñanza del clima en secundaria y en la universidad
+- **El público general**: una forma accesible de acercarse al tema sin leer informes especializados
 
-The Atlas is a reliable guide for anyone who wants to understand climate change in depth:
+## ¿Te interesa el Atlas del Cambio Climático en tu idioma?
 
-- **Journalists, public administration and businesses** – quick orientation in data and context you can cite
-- **Students and teachers** – a complete overview of the topic, usable as the backbone of a climate curriculum in secondary and higher education
-- **The general public** – an accessible way into the topic without reading specialist reports
+Puedes hacerlo realidad, y te ayudamos.
 
-## Interested in the Atlas of Climate Change in your own language?
+[**Consigue el Atlas en tu idioma**](https://atlasofclimatechange.org/get-the-atlas-in-your-language/)
 
-You can make it happen — and we'll help.
+## Quién está detrás del Atlas
 
-[**Get the Atlas in your language**](/get-the-atlas-in-your-language/)
+**[Fakta o klimatu](https://faktaoklimatu.cz/o-nas)** es un equipo interdisciplinar de analistas, con sede en Chequia, que elabora visualizaciones de datos y análisis independientes sobre el cambio climático y la transición hacia una economía baja en carbono.
 
-## Who's behind the Atlas
+Autores:\
+*Ondřej Přibyla, Petr Daniš y Raúl García Rodríguez*
 
-**[Fakta o klimatu](https://faktaoklimatu.cz/o-nas)** (Facts on Climate) is an interdisciplinary team of analysts based in Czechia specialising in climate change and the transition to a low-carbon economy. Through scientific data visualisations and original analytical work, the team draws attention to critical issues while providing clear, accessible information to everyone.
+Raúl García Rodríguez es autor de las dos dobles páginas dedicadas a España: «[España se calienta más rápido que la media mundial](/espana-se-calienta-mas-rapido-que-la-media-mundial/)» y «[Cómo evolucionan las emisiones en España](/como-evolucionan-las-emisiones-en-espana/)».
 
-Authors:\
-*Ondřej Přibyla & Petr Daniš*
+Traducción y adaptación al español:\
+*Raúl García Rodríguez*
 
-Information & Graphic Design:\
+Diseño de la información y diseño gráfico:\
 *Marcel Otruba, Kristína Pšorn Zákopčanová*
 
-Contributors:\
-*Kateřina Kolouch Grabovská, Jiří Lněnička, Matěj Kolouch Grabovský*
+Revisión experta de la versión en español:\
+*Dr. Raúl Pérez Sánchez, Grupo de Investigación Economía de la Vivienda y Sector Inmobiliario (ECOVISI), Universidad de Alicante; Raúl García Rodríguez, miembro del Grupo Asesor sobre el Mercado Inmobiliario (REM) de la Comisión Económica de las Naciones Unidas para Europa (CEPE/UNECE)*
 
-Expert Review:\
-*Adam Smith, Tyndall Centre for Climate Change Research, University of East Anglia; Becca Beutel, Department of Earth, Ocean and Atmospheric Sciences, University of British Columbia; Tereza Jarnikova, Tyndall Centre for Climate Change Research, University of East Anglia*
+Revisión experta de la versión original en inglés:\
+*Adam Smith, Tyndall Centre for Climate Change Research, Universidad de East Anglia; Becca Beutel, Departamento de Ciencias de la Tierra, el Océano y la Atmósfera, Universidad de Columbia Británica; Tereza Jarnikova, Tyndall Centre for Climate Change Research, Universidad de East Anglia*
 
-Proofreading:\
-*Roman Blahynka*
+Esta obra se publica bajo una licencia Creative Commons Reconocimiento 4.0 Internacional (CC BY 4.0): [https://creativecommons.org/licenses/by/4.0/deed.es](https://creativecommons.org/licenses/by/4.0/deed.es)
 
-The Atlas is licensed under a Creative Commons Attribution 4.0 International License (CC BY 4.0) – [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/)
+Se permite copiar, distribuir y adaptar el material, incluso con fines comerciales, siempre que se cite adecuadamente la fuente.
 
-You are free to share and adapt the material as long as appropriate credit is given.
-
-The English edition and 2026 update of the Atlas were supported by PPG.
+La edición en español y la actualización de 2026 del Atlas contaron con el apoyo de PPG.

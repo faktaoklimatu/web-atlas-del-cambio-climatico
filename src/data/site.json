@@ -1,7 +1,7 @@
 {
   "menuLinks": [
     {
-      "label": "Facts on Climate",
+      "label": "Fakta o klimatu",
       "url": "https://factsonclimate.org/"
     }
   ],
@@ -17,6 +17,12 @@
       "flag": "🇨🇿",
       "url": "https://atlasklimatu.cz",
       "hreflang": "cs"
+    },
+    {
+      "code": "ES",
+      "flag": "🇪🇸",
+      "url": "https://atlasdelcambioclimatico.es",
+      "hreflang": "es"
     }
   ],
   "socialLinks": [
@@ -51,7 +57,7 @@
       "icon": "/images/social/youtube.svg"
     }
   ],
-  "atlasPdfUrl": "/images/atlas/atlas-of-climate-change-online.pdf",
-  "languageVersionsUrl": "https://google.com/",
-  "footerLegal": "The English edition and 2026 update of the Atlas were supported by PPG.  \n© 2026 Otevřená data o klimatu, z.ú. · CC BY 4.0 · info@faktaoklimatu.cz"
+  "atlasPdfUrl": "",
+  "languageVersionsUrl": "https://atlasofclimatechange.org/get-the-atlas-in-your-language/",
+  "footerLegal": "La edición en español y la actualización de 2026 del Atlas contaron con el apoyo de PPG.  \n© 2026 Otevřená data o klimatu, z.ú. · CC BY 4.0 · info@faktaoklimatu.cz"
 }

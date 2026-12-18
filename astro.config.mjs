@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import { satteri } from '@astrojs/markdown-satteri';
 import sitemap from '@astrojs/sitemap';
 import { deployConfig } from './public/deploy.config.js';
+import { ui } from './src/data/ui.ts';
 import { satteriBaseLinks, satteriNewTabLinks } from './src/utils/satteri-plugins.mjs';
 
 // Deploy identity (site URL, base path, CMS repo) lives in one place —
@@ -28,6 +29,9 @@ export default defineConfig({
   base,
   integrations: [sitemap({ filter: (page) => !page.endsWith('/404/') })],
   markdown: {
-    processor: satteri({ hastPlugins: [satteriBaseLinks(base), satteriNewTabLinks()] }),
+    processor: satteri({
+      hastPlugins: [satteriBaseLinks(base), satteriNewTabLinks()],
+      features: { gfm: { footnotes: ui.footnotes } },
+    }),
   },
 });
