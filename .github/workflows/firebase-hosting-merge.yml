@@ -17,4 +17,4 @@ jobs:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_EN_ATLAS_OF_CLIMATE_CHANGE }}
           channelId: live
-          projectId: en-atlas-of-climate-change
+          projectId: es-atlas-del-cambio-climatico
